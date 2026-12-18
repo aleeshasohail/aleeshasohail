@@ -1,4 +1,6 @@
-Hi! I'm a second-year Computer Science student at McMaster University with interests in consumer software, applied AI, data systems, and human-centered design. Incoming:
+Hi! I'm a second-year Computer Science student at McMaster University with interests in consumer software, applied AI, data systems, and human-centered design.
+
+Incoming:
 - Product Engineer Intern [@AMD](https://github.com/amd)
 
 Previously:
